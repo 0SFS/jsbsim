@@ -76,6 +76,9 @@ ipch/
 .env
 .venv/
 
+# Fork-owned development tooling; separate from wasm/ SDK dependencies.
+/node_modules/
+
 #################
 ## Jupyter
 #################

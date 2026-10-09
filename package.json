@@ -1,0 +1,16 @@
+{
+  "name": "@felipegalind0/jsbsim-fork-policy",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Development-only attribution tooling for the maintained JSBSim fork; not the native engine or WASM SDK package.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "attribution": "node node_modules/@foss-earth/ci/bin/attribution.mjs",
+    "attribution:conformance": "node node_modules/@foss-earth/ci/bin/conformance.mjs --consumer ."
+  },
+  "devDependencies": {
+    "@foss-earth/ci": "file:ci/deps/foss-earth-ci-0.1.0-9e046dd.tgz"
+  }
+}
