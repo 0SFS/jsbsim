@@ -1,6 +1,6 @@
 # JSBSim WASM Tooling + TypeScript SDK
 
-This directory builds its enclosing [JSBSim repository](https://github.com/Felipegalind0/jsbsim) to WebAssembly for Node.js and browsers, and ships a TypeScript SDK for loading and interacting with `FGFDMExec`. Engine and SDK come from one captured repository revision. Native JSBSim originates with [JSBSim-Team/jsbsim](https://github.com/JSBSim-Team/jsbsim); this wrapper preserves the upstream SDK authorship.
+This directory builds its enclosing [JSBSim repository](https://github.com/0SFS/jsbsim) to WebAssembly for Node.js and browsers, and ships a TypeScript SDK for loading and interacting with `FGFDMExec`. Engine and SDK come from one captured repository revision. Native JSBSim originates with [JSBSim-Team/jsbsim](https://github.com/JSBSim-Team/jsbsim); this wrapper preserves the upstream SDK authorship.
 
 > [!WARNING]  
 > This toolkit is still in early development and may contain bugs or unexpected behavior.

@@ -10,7 +10,7 @@ locally, then the component's documented checks. Authorship checks cover every
 change, including documentation and content. Workflow/policy updates use the
 coordinator's trusted review path. Never publish synthetic invalid fixture commits.
 
-These instructions govern the maintained `Felipegalind0/jsbsim` fork. Its native
+These instructions govern the maintained `0SFS/jsbsim` fork. Its native
 engine and `wasm/` SDK retain their existing owners, licenses and build contracts.
 The root npm manifest is private development tooling only; it does not replace
 `wasm/package.json`, add a runtime dependency, build native code or package WASM.
@@ -18,7 +18,7 @@ The shared component's AGPL-3.0-only license applies to that dependency; origina
 JSBSim, SDK and third-party notices remain intact.
 
 Upstream contributions remain focused review branches under the existing
-[upstream contribution policy](../../0sfs/docs/jsbsim-upstream-contribution-policy.md).
+[upstream contribution policy](../research/jsbsim-upstream-contribution-policy.md).
 Do not send this fork's governance, caller, root tooling manifests or CI artifact
 upstream. Preserve upstream human headers, history, review branches and open PR
 ancestry. Do not invent addresses for historical non-mailbox or empty Git fields,

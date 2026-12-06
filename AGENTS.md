@@ -9,12 +9,14 @@ are documented in [CONTRIBUTING.md](CONTRIBUTING.md). Invoke the installed
 shared component; do not copy its validator. Reserve the shared check slot
 before conformance or full-history audits, and preserve ignored build evidence.
 
-This checkout is Felipegalind0's fork of JSBSim. Its `master` carries the fork's
+Follow the shared 0SFS rules in [../.github/AGENTS.md](../.github/AGENTS.md).
+
+This checkout is the maintained 0SFS fork of JSBSim. Its `master` carries the fork's
 own work, the WASM SDK under `wasm/` among it, and pull requests to JSBSim-Team
 are cut from review branches that hold only what each one changes. This file is
 the fork's and never goes into one. How the fork is built, packaged and used by
-0SFS: `../../0sfs/docs/jsbsim.md`; how upstream contributions are made:
-`../../0sfs/docs/jsbsim-upstream-contribution-policy.md`.
+0SFS: `../fly/docs/jsbsim.md`; how upstream contributions are made:
+`../research/jsbsim-upstream-contribution-policy.md`.
 
 ## Compute
 
